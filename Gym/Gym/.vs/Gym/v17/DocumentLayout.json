@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|c:\\users\\admin\\source\\repos\\gym\\gym\\gym\\gym\\exercisespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|solutionrelative:gym\\exercisespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|c:\\users\\admin\\source\\repos\\gym\\gym\\gym\\gym\\exercisespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|solutionrelative:gym\\exercisespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|c:\\users\\admin\\source\\repos\\gym\\gym\\gym\\gym\\services\\exerciseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|solutionrelative:gym\\services\\exerciseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|c:\\users\\admin\\source\\repos\\gym\\gym\\gym\\gym\\mainpage_onnx.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|solutionrelative:gym\\mainpage_onnx.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|c:\\users\\admin\\source\\repos\\gym\\gym\\gym\\gym\\mainpage_onnx.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|solutionrelative:gym\\mainpage_onnx.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|c:\\users\\admin\\source\\repos\\gym\\gym\\gym\\gym\\leaderboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|solutionrelative:gym\\leaderboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|c:\\users\\admin\\source\\repos\\gym\\gym\\gym\\gym\\leaderboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|solutionrelative:gym\\leaderboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|c:\\users\\admin\\source\\repos\\gym\\gym\\gym\\gym\\models\\leaderboarditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6F17652-222E-4BAD-B330-BEBC45539F6C}|Gym\\Gym.csproj|solutionrelative:gym\\models\\leaderboarditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3fd5e0cc-709a-4f8c-94c3-7f0f8dff5bb2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{db388bf8-d8ab-4d02-9b1c-0ad37b3db1b0}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExercisesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\ExercisesPage.xaml.cs",
+              "RelativeDocumentMoniker": "Gym\\ExercisesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\ExercisesPage.xaml.cs",
+              "RelativeToolTip": "Gym\\ExercisesPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T10:10:03.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExercisesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\ExercisesPage.xaml",
+              "RelativeDocumentMoniker": "Gym\\ExercisesPage.xaml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\ExercisesPage.xaml",
+              "RelativeToolTip": "Gym\\ExercisesPage.xaml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-20T10:09:51.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExerciseService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\Services\\ExerciseService.cs",
+              "RelativeDocumentMoniker": "Gym\\Services\\ExerciseService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\Services\\ExerciseService.cs",
+              "RelativeToolTip": "Gym\\Services\\ExerciseService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T10:00:51.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage_Onnx.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\MainPage_Onnx.xaml.cs",
+              "RelativeDocumentMoniker": "Gym\\MainPage_Onnx.xaml.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\MainPage_Onnx.xaml.cs",
+              "RelativeToolTip": "Gym\\MainPage_Onnx.xaml.cs",
+              "ViewState": "AgIAAHoEAAAAAAAAAAAiwIAEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:53:19.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage_Onnx.xaml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\MainPage_Onnx.xaml",
+              "RelativeDocumentMoniker": "Gym\\MainPage_Onnx.xaml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\MainPage_Onnx.xaml",
+              "RelativeToolTip": "Gym\\MainPage_Onnx.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T12:52:55.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LeaderboardItem.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\Models\\LeaderboardItem.cs",
+              "RelativeDocumentMoniker": "Gym\\Models\\LeaderboardItem.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\Models\\LeaderboardItem.cs",
+              "RelativeToolTip": "Gym\\Models\\LeaderboardItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:27:48.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LeaderboardPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\LeaderboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "Gym\\LeaderboardPage.xaml.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\LeaderboardPage.xaml.cs",
+              "RelativeToolTip": "Gym\\LeaderboardPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:22:42.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LeaderboardPage.xaml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\LeaderboardPage.xaml",
+              "RelativeDocumentMoniker": "Gym\\LeaderboardPage.xaml",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Gym\\Gym\\Gym\\Gym\\LeaderboardPage.xaml",
+              "RelativeToolTip": "Gym\\LeaderboardPage.xaml",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAowFsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-13T16:22:00.114Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
